@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="todo-app" id="todo-app">
+            <div class="header-row">
+                <div>
+                    <h2><i class="fa-solid fa-list-check"></i> Todo List</h2>
+                    <p class="subtitle">Stay organized and keep your day on track</p>
+                </div>
+                <button class="theme-btn" id="theme-btn" type="button" aria-label="Toggle dark mode">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+            </div>
+            <div class="row">
+                <input type="text" id="input-box" placeholder="Add a new task">
+                <button onclick="addTask()" id="add-btn">Add</button>
+            </div>
+            <div class="actions">
+                <span class="task-count" id="task-count">0 tasks</span>
+                <div class="action-buttons">
+                    <button class="secondary-btn" id="mark-all-btn" type="button">Mark All Complete</button>
+                    <button class="clear-btn" id="clear-btn" type="button">Clear All</button>
+                </div>
+            </div>
+            <ul id="list-container"></ul>
+        </div>
+    </div>
+    
+</body>
+<script src="script.js"></script>
+</html>
