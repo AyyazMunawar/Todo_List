@@ -6,11 +6,8 @@ A todo list app with drag-and-drop reordering, inline editing, a dark theme, and
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-**Live Demo:** https://ayyaz-todo-list.vercel.app
 
-## Screenshot
 
-![Live demo screenshot](https://image.thum.io/get/width/1200/https://ayyaz-todo-list.vercel.app/)
 
 ## Features
 
